@@ -1,37 +1,42 @@
- def janken
-  puts "[0]:グー\n[1]:チョキ\n[2]:パー"
+ef registration_student
+  # 生徒の名前と年齢を登録できるようにしなさい
+  student = {}
+  puts '生徒名を入力してください'
+  puts '生徒の年齢を入力してください'
 
-  # ターミナルからじゃんけんの手を入力
-  player_hand = 
-
-  # 乱数でプログラム側の手を決定
-  program_hand = 
-
-  jankens = ["グー", "チョキ", "パー"]
-
-  puts "あなたの手:#{jankens[player_hand]}, わたしの手:#{jankens[program_hand]}"
-
-  # あいこの判定はplayer_handとprogram_handの値が等しいとき
-  if 
-    puts "あいこで"
-    # 返り値を返す
-
- # じゃんけんに勝つパターンを全て並べる
-  elsif
-    puts "あなたの勝ちです"
-   # 返り値を返す
-
-  else
-    puts "あなたの負けです"
-    # 返り値を返す
-
-  end
+  # 登録した生徒の国語、数学、英語の点数を登録できるようにしなさい
+  puts "国語の得点は？"
+  puts "数学の得点は？"
+  puts "英語の得点は？"
 end
 
-next_game = true
+def show_student_name
+  # 登録された生徒の名前を番号を振って表示しなさい
+  puts '見たい生徒の番号を入力してください'
 
-puts "最初はグー、じゃんけん..."
+  # 選択された生徒の名前、年齢、国語、数学、英語の点数を表示できるようにしなさい
+  puts "名前:"
+  puts "年齢:"
+  puts "国語:"
+  puts "数学:"
+  puts "英語:"
+end
 
-while next_game do
-# jankenメソッドの返り値をnext_gameに代入
+students = []
+
+while true
+  puts '行いたい項目を選択してください'
+  puts '[1]点数を登録する'
+  puts '[2]点数を確認する'
+  puts '[3]終了する'
+  input = gets.to_i
+  if input == 1
+    registration_student
+  elsif input == 2
+    show_student_name
+  elsif input == 3
+    # アプリケーションを終了させなさい
+  else
+    puts '無効な値です'
+  end
 end
